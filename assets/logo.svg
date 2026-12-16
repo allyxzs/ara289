@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<defs><linearGradient id="vidro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b79cff"/><stop offset="1" stop-color="#6d3bd1"/></linearGradient></defs>
+<rect width="160" height="160" rx="32" fill="#171126"/>
+<rect x="26" y="38" width="108" height="84" rx="16" fill="url(#vidro)" opacity=".9" transform="rotate(-4 80 80)"/>
+<circle cx="58" cy="70" r="14" fill="#efeaff"/>
+<rect x="82" y="58" width="38" height="9" rx="4.5" fill="#efeaff"/>
+<rect x="82" y="74" width="28" height="8" rx="4" fill="#d6c4ff"/>
+<rect x="42" y="98" width="76" height="8" rx="4" fill="#d6c4ff" transform="rotate(-4 80 80)"/>
+</svg>

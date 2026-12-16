@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="344" viewBox="0 0 760 344" font-family="DejaVu Sans, sans-serif">
+<defs><linearGradient id="roxo" x1="0" x2="1"><stop offset="0" stop-color="#6d3bd1"/><stop offset="1" stop-color="#b79cff"/></linearGradient></defs>
+<rect width="760" height="344" rx="18" fill="#171126"/>
+<text x="24" y="40" fill="#b79cff" font-size="22" font-weight="bold">ARA 289 · consistência por canal</text>
+<text x="24" y="64" fill="#9d8fc4" font-size="14">Luna Prado (@lunaprado.design) · consistência 72/100 · Quase lá</text>
+<text x="24" y="112" fill="#e6def7" font-size="16">rede social (fictícia)</text>
+<rect x="210" y="92" width="430" height="26" rx="13" fill="#2a2140"/>
+<rect x="210" y="92" width="430.0" height="26" rx="13" fill="url(#roxo)"/>
+<text x="652.0" y="112" fill="#b79cff" font-size="16" font-weight="bold">100</text>
+<text x="24" y="168" fill="#e6def7" font-size="16">portfólio (fictício)</text>
+<rect x="210" y="148" width="430" height="26" rx="13" fill="#2a2140"/>
+<rect x="210" y="148" width="309.6" height="26" rx="13" fill="url(#roxo)"/>
+<text x="531.6" y="168" fill="#b79cff" font-size="16" font-weight="bold">72</text>
+<text x="24" y="224" fill="#e6def7" font-size="16">newsletter (fictícia)</text>
+<rect x="210" y="204" width="430" height="26" rx="13" fill="#2a2140"/>
+<rect x="210" y="204" width="107.5" height="26" rx="13" fill="url(#roxo)"/>
+<text x="329.5" y="224" fill="#b79cff" font-size="16" font-weight="bold">25</text>
+<text x="24" y="280" fill="#e6def7" font-size="16">comunidade (fictícia)</text>
+<rect x="210" y="260" width="430" height="26" rx="13" fill="#2a2140"/>
+<rect x="210" y="260" width="395.6" height="26" rx="13" fill="url(#roxo)"/>
+<text x="617.6" y="280" fill="#b79cff" font-size="16" font-weight="bold">92</text>
+</svg>
